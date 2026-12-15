@@ -1,7 +1,11 @@
 <div align="center">
   <img src="assets/logo.svg" alt="VisionTrack AI Logo" width="68" height="68" />
-  <h1>VisionTrack AI</h1>
+  <h1>VisionTrack AI | CodeAlpha AI Internship</h1>
   <p><strong>Real-Time Object Detection &amp; Multi-Object Tracking Platform</strong></p>
+  <p>
+    <em>CodeAlpha Artificial Intelligence Internship — Task 4: Object Detection and Tracking</em><br />
+    Developer: <a href="https://github.com/shohel-dev"><strong>Shohel Shaikh</strong></a>
+  </p>
   <p>
     An enterprise-styled, CPU-optimized computer vision monitoring application combining
     pretrained <strong>YOLO11n</strong> object detection, a custom <strong>SORT</strong>
@@ -9,6 +13,7 @@
   </p>
 
   <p>
+    <img src="https://img.shields.io/badge/CodeAlpha-Task%204%20(AI%20Internship)-2563EB?style=flat-square" alt="CodeAlpha Task 4" />
     <img src="https://img.shields.io/badge/Python-3.10%20%7C%203.11-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10 | 3.11" />
     <img src="https://img.shields.io/badge/Detection-YOLO11n%20(CPU)-2563EB?style=flat-square" alt="YOLO11n CPU" />
     <img src="https://img.shields.io/badge/Tracking-SORT%20(Kalman%20%2B%20Hungarian)-0F766E?style=flat-square" alt="SORT Tracker" />
@@ -33,7 +38,7 @@
 
 ## Project Overview
 
-**VisionTrack AI** is built to run reliable, frame-by-frame object detection and persistent multi-object tracking on standard **Windows 10/11 CPU-only systems** without requiring NVIDIA CUDA or external cloud APIs.
+**VisionTrack AI** was developed by **Shohel Shaikh** for the **CodeAlpha Artificial Intelligence Internship (Task 4: Object Detection and Tracking)**. It runs reliable, frame-by-frame object detection and persistent multi-object tracking on standard **Windows 10/11 CPU-only systems** without requiring NVIDIA CUDA or external cloud APIs.
 
 Every metric, track record, timeline chart, and export file is generated strictly from genuine YOLO11n inference and SORT tracking output. The dashboard supports both **Light** (default) and **Dark** themes, putting the live annotated video feed and operational telemetry at the center of the workspace.
 
@@ -171,11 +176,11 @@ flowchart LR
 
 ## Windows Installation
 
-Run the following commands in **Windows PowerShell** inside the `VisionTrack-AI` directory:
+Run the following commands in **Windows PowerShell** inside the cloned project directory:
 
 ```powershell
-git clone https://github.com/shohel-dev/VisionTrack-AI.git
-cd VisionTrack-AI
+git clone https://github.com/shohel-dev/CodeAlpha_VisionTrackAI.git
+cd CodeAlpha_VisionTrackAI
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
@@ -204,7 +209,7 @@ Or invoke the virtual environment interpreter directly without activating:
 
 - On first inference, Ultralytics automatically downloads pretrained **`yolo11n.pt`** weights (~5.4 MB).
 - Internet access is required only for that initial download; subsequent runs operate offline using the cached weights.
-- If internet access is unavailable during first run, VisionTrack AI displays an explicit error explaining how to connect or place `yolo11n.pt` in the `VisionTrack-AI/` root directory.
+- If internet access is unavailable during first run, VisionTrack AI displays an explicit error explaining how to connect or place `yolo11n.pt` in the repository root directory.
 
 ---
 
@@ -273,7 +278,7 @@ The test suite (`tests/`) covers detector configuration, bounding-box clamping, 
 ## Project Structure
 
 ```text
-VisionTrack-AI/
+CodeAlpha_VisionTrackAI/
 ├── .gitignore
 ├── .streamlit/
 │   └── config.toml
@@ -318,6 +323,7 @@ VisionTrack-AI/
 
 ## Credits & Third-Party Licenses
 
+- **Developer:** Shohel Shaikh ([github.com/shohel-dev](https://github.com/shohel-dev)) — CodeAlpha Artificial Intelligence Internship (Task 4)
 - **SORT Algorithm**: Inspired by Alex Bewley, Zongyuan Ge, Lionel Ott, Fabio Ramos, and Ben Upcroft, *"Simple Online and Realtime Tracking"* (ICIP 2016); implemented from scratch in `core/tracker.py` using NumPy and SciPy.
 - **Ultralytics YOLO**: AGPL-3.0 (used via the official `ultralytics` package for pretrained CPU inference).
 - **PyTorch / TorchVision / NumPy / SciPy / Pandas**: BSD-3-Clause.
